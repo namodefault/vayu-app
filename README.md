@@ -7,7 +7,7 @@ indoor air quality hacks and sustainable alternatives, and shows the direct
 impact of every choice, worked out by fixed formulas from cited factors.
 Generative AI explains the plan; the figures come from the engine.
 
-Live: <https://vayu-mitra.seriouss.workers.dev>
+Live: <https://vayu-mitra.vayumitra.workers.dev>
 
 ## Chosen Vertical
 
